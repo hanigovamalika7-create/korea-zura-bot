@@ -1,5 +1,57 @@
 [
   {
+    "id": "monica-20261202-black-dress",
+    "name": "Monika.Magni · Чёрное длинное платье",
+    "price": "6 000 ₽ в розницу и оптом",
+    "sizes": [
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26
+    ],
+    "description": "Длинное чёрное платье свободного кроя с длинными рукавами.",
+    "photo_path": "photos/monica-20261202-black-dress.jpeg",
+    "extra_photo_path": "photos/monica-20261202-black-dress-detail.jpeg"
+  },
+  {
+    "id": "monica-20261202-side-chiffon",
+    "name": "Monika.Magni · Платье с шифоновыми вставками по бокам",
+    "price": "6 500 ₽ в розницу · 6 000 ₽ оптом",
+    "sizes": [
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26
+    ],
+    "description": "Длинное чёрное платье с шифоновыми вставками с обеих сторон.",
+    "photo_path": "photos/monica-20261202-side-chiffon.jpeg",
+    "extra_photo_path": "photos/monica-20261202-side-chiffon-detail.jpeg"
+  },
+  {
+    "id": "monica-20261202-denim-robe",
+    "name": "Monika.Magni · Джинсовый халат с ремешком",
+    "price": "4 500 ₽",
+    "sizes": [
+      12,
+      14,
+      16,
+      18,
+      20,
+      22
+    ],
+    "description": "Длинный джинсовый халат. Ремешок в комплекте.",
+    "photo_path": "photos/monica-20261202-denim-robe.jpeg",
+    "extra_photo_path": "photos/monica-20261202-denim-robe-detail.jpeg"
+  },
+  {
     "id": "mayak-short-amber-leaves",
     "name": "Короткое · Серо-синее с охристыми листьями",
     "price": "1 500 ₽",
